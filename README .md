@@ -124,7 +124,7 @@ Please follow Kaggle's dataset terms and attribution requirements when reusing t
 The notebook was developed for Google Colab.
 
 1. Download or clone this project repository.
-2. Open `Matas_Marketing_Campaign_AB_Testing_Corrected.ipynb` in [Google Colab](https://colab.research.google.com/) or Jupyter Notebook.
+2. Open `Matas_Marketing_Campaign_AB_Testing.ipynb` in [Google Colab](https://colab.research.google.com/) or Jupyter Notebook.
 3. Obtain the dataset from the Kaggle link above.
 4. Configure Kaggle API credentials in Colab when prompted.
 5. Run the notebook cells in order.
@@ -137,7 +137,7 @@ pip install pandas numpy matplotlib seaborn statsmodels kaggle
 
 ## Project file
 
-- `Matas_Marketing_Campaign_AB_Testing_Corrected.ipynb` — notebook containing the data preparation, analysis, statistical testing, visualisations, and recommendations.
+- `Matas_Marketing_Campaign_AB_Testing.ipynb` — notebook containing the data preparation, analysis, statistical testing, visualisations, and recommendations.
 
 ## Important limitation
 
